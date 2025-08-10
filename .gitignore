@@ -1,0 +1,6 @@
+message.py
+.venv/
+__pycache__/
+unused/
+session.txt
+.env
